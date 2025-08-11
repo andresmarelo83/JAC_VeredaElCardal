@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junta de Acción Comunal - Vereda El Cardal</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Archivo CSS personalizado -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand" href="#inicio">
+                <img src="images/Logo de la Junta de Acción Comunal.png" alt="Logo JAC El Cardal" class="logo-img">
+                <span class="brand-text">JAC El Cardal</span>
+            </a>
+            
+            <!-- Botón de idioma (fuera del menú) -->
+            <div class="language-switcher me-3">
+                <button class="btn btn-outline-success btn-sm" id="langToggle">
+                    <i class="fas fa-globe"></i> ES
+                </button>
+            </div>
+            
+            <!-- Botón del menú móvil -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <!-- Menú de navegación -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio" data-es="Inicio" data-en="Home">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#historia" data-es="Historia" data-en="History">Historia</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#productos" data-es="Productos" data-en="Products">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#mision-vision" data-es="Misión y Visión" data-en="Mission & Vision">Misión y Visión</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#proyectos" data-es="Proyectos" data-en="Projects">Proyectos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#avisos" data-es="Avisos" data-en="Notices">Avisos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#convocatorias" data-es="Convocatorias" data-en="Calls">Convocatorias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#eventos" data-es="Eventos" data-en="Events">Eventos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#galeria" data-es="Galería" data-en="Gallery">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Inicio -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-overlay">
+            <div class="container h-100">
+                <div class="row h-100 align-items-center">
+                    <div class="col-lg-8 mx-auto text-center text-white">
+                        <div class="hero-logo mb-4 fade-in">
+                            <img src="images/Logo de la Junta de Acción Comunal.png" alt="Logo JAC El Cardal" class="img-fluid hero-logo-img">
+                        </div>
+                        <h1 class="display-4 fw-bold mb-4 fade-in-delay" data-es="Bienvenidos a la Vereda El Cardal" data-en="Welcome to El Cardal Village">
+                            Bienvenidos a la Vereda El Cardal
+                        </h1>
+                        <p class="lead mb-4 fade-in-delay" data-es="Unidos por nuestra vereda, construyendo futuro" data-en="United for our village, building the future">
+                            Unidos por nuestra vereda, construyendo futuro
+                        </p>
+                        <a href="#historia" class="btn btn-primary btn-lg smooth-scroll fade-in-delay-2" data-es="Conoce Nuestra Historia" data-en="Learn Our History">
+                            Conoce Nuestra Historia
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Historia -->
+    <section id="historia" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <h2 class="text-center mb-5 section-title" data-es="Nuestra Historia" data-en="Our History">Nuestra Historia</h2>
+                    
+                    <!-- Origen - 1991 -->
+                    <div class="card shadow-sm mb-4">
+                        <div class="card-body p-5">
+                            <div class="row align-items-center">
+                                <div class="col-md-8">
+                                    <h4 class="text-primary mb-3" data-es="🌱 El Origen (1991) - Un Sueño de Comunidad" data-en="🌱 The Origin (1991) - A Community Dream">🌱 El Origen (1991) - Un Sueño de Comunidad</h4>
+                                    <p data-es="En 1991, gracias a la iniciativa de doña Elmira Loaiza, quien vio la necesidad de que la vereda estuviera legalmente reconocida ante el municipio de San Carlos, nació la idea de crear la Junta de Acción Comunal." data-en="In 1991, thanks to the initiative of Mrs. Elmira Loaiza, who saw the need for the village to be legally recognized by the municipality of San Carlos, the idea of creating the Community Action Board was born.">
+                                        En 1991, gracias a la iniciativa de doña Elmira Loaiza, quien vio la necesidad de que la vereda estuviera legalmente reconocida ante el municipio de San Carlos, nació la idea de crear la Junta de Acción Comunal.
+                                    </p>
+                                    <p data-es="La primera reunión se realizó en la casa de don José Clavijo, y de allí surgieron los primeros cargos: presidente, secretario y socios fundadores." data-en="The first meeting was held at the house of Mr. José Clavijo, and from there emerged the first positions: president, secretary and founding members.">
+                                        La primera reunión se realizó en la casa de don José Clavijo, y de allí surgieron los primeros cargos: presidente, secretario y socios fundadores.
+                                    </p>
+                                </div>
+                                <div class="col-md-4 text-center">
+                                    <img src="images/Logo de la Junta de Acción Comunal.png" alt="Logo JAC" class="img-fluid rounded shadow" style="max-height: 150px;">
+                                </div>
+                            </div>
+                            <div class="mt-3">
+                                <h6 class="text-muted" data-es="Fundadores destacados:" data-en="Notable founders:">Fundadores destacados:</h6>
+                                <p class="small text-muted">Guillermo Arturo Ciro Quiceno, Belarmino Henao, Gustavo Clavijo, Alonso Ciro, Luciano Usme, Ligia Ciro, entre otros vecinos comprometidos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Primeros Logros -->
+                    <div class="card shadow-sm mb-4">
+                        <div class="card-body p-5">
+                            <h4 class="text-primary mb-3" data-es="🏫 Los Primeros Logros - Escuela y Energía" data-en="🏫 First Achievements - School and Electricity">🏫 Los Primeros Logros - Escuela y Energía</h4>
+                            <p data-es="En esos años, los niños debían caminar largas distancias para estudiar en Culebritas o Agualinda. Con el apoyo de doña Elmira y su familia, se gestionó la llegada de energía eléctrica y se donó un terreno (gracias a don José Clavijo) para construir la primera escuela." data-en="In those years, children had to walk long distances to study in Culebritas or Agualinda. With the support of Mrs. Elmira and her family, the arrival of electricity was managed and land was donated (thanks to Mr. José Clavijo) to build the first school.">
+                                En esos años, los niños debían caminar largas distancias para estudiar en Culebritas o Agualinda. Con el apoyo de doña Elmira y su familia, se gestionó la llegada de energía eléctrica y se donó un terreno (gracias a don José Clavijo) para construir la primera escuela.
+                            </p>
+                            <p data-es="La primera profesora fue Marta Lucía Parra, y las clases se dictaban en un kiosco de iraca hasta que se construyó el salón, comedor y cocina escolar, con apoyo de las alcaldías de la época." data-en="The first teacher was Marta Lucía Parra, and classes were held in an iraca kiosk until the classroom, dining room and school kitchen were built, with support from the mayors of the time.">
+                                La primera profesora fue Marta Lucía Parra, y las clases se dictaban en un kiosco de iraca hasta que se construyó el salón, comedor y cocina escolar, con apoyo de las alcaldías de la época.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Trabajo Comunitario -->
+                    <div class="card shadow-sm mb-4">
+                        <div class="card-body p-5">
+                            <div class="row align-items-center">
+                                <div class="col-md-8">
+                                    <h4 class="text-primary mb-3" data-es="🤝 Trabajo Comunitario - Convites y Eventos" data-en="🤝 Community Work - Gatherings and Events">🤝 Trabajo Comunitario - Convites y Eventos</h4>
+                                    <p data-es="La comunidad se organizó para recaudar fondos a través de ventas, rifas y convites. Incluso se recibió la donación de un cerdo para la inauguración. Todos aportaban, desde preparar empanadas y buñuelos hasta donar materiales." data-en="The community organized to raise funds through sales, raffles and community gatherings. They even received the donation of a pig for the inauguration. Everyone contributed, from preparing empanadas and buñuelos to donating materials.">
+                                        La comunidad se organizó para recaudar fondos a través de ventas, rifas y convites. Incluso se recibió la donación de un cerdo para la inauguración. Todos aportaban, desde preparar empanadas y buñuelos hasta donar materiales.
+                                    </p>
+                                </div>
+                                <div class="col-md-4 text-center">
+                                    <img src="images/Panela.png" alt="Tradición comunitaria" class="img-fluid rounded shadow" style="max-height: 120px;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyectos de Infraestructura -->
+                    <div class="card shadow-sm mb-4">
+                        <div class="card-body p-5">
+                            <h4 class="text-primary mb-3" data-es="🛤️ Proyectos de Infraestructura - La Vía Soñada" data-en="🛤️ Infrastructure Projects - The Dreamed Road">🛤️ Proyectos de Infraestructura - La Vía Soñada</h4>
+                            <p data-es="En 1999 se iniciaron gestiones para abrir una vía por el sector de EPM, con apoyo de la empresa y de la alcaldía. Se hicieron trazos, picas y hasta un puente, pero el proyecto se detuvo tras el asesinato del alcalde que lo impulsaba." data-en="In 1999, efforts began to open a road through the EPM sector, with support from the company and the mayor's office. Layouts, clearings and even a bridge were made, but the project stopped after the assassination of the mayor who promoted it.">
+                                En 1999 se iniciaron gestiones para abrir una vía por el sector de EPM, con apoyo de la empresa y de la alcaldía. Se hicieron trazos, picas y hasta un puente, pero el proyecto se detuvo tras el asesinato del alcalde que lo impulsaba.
+                            </p>
+                            <p class="text-success" data-es="Aún hoy, EPM mantiene disposición para retomarlo." data-en="Even today, EPM maintains willingness to resume it.">
+                                <strong>Aún hoy, EPM mantiene disposición para retomarlo.</strong>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Historia Productiva -->
+                    <div class="card shadow-sm mb-4">
+                        <div class="card-body p-5">
+                            <div class="row align-items-center">
+                                <div class="col-md-4 text-center">
+                                    <img src="images/cafe.png" alt="Tradición agrícola" class="img-fluid rounded shadow" style="max-height: 120px;">
+                                </div>
+                                <div class="col-md-8">
+                                    <h4 class="text-primary mb-3" data-es="🌾 Una Vereda con Historia Productiva" data-en="🌾 A Village with Productive History">🌾 Una Vereda con Historia Productiva</h4>
+                                    <p data-es="El Cardal siempre ha sido tierra agrícola y ganadera. En sus fincas se cultivaba café, caña y se criaba ganado. Antes, las familias podían autoabastecerse de leche, queso y panela sin ir al pueblo." data-en="El Cardal has always been agricultural and livestock land. Coffee, sugarcane were grown and cattle were raised on its farms. Before, families could supply themselves with milk, cheese and panela without going to town.">
+                                        El Cardal siempre ha sido tierra agrícola y ganadera. En sus fincas se cultivaba café, caña y se criaba ganado. Antes, las familias podían autoabastecerse de leche, queso y panela sin ir al pueblo.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Presente y Futuro -->
+                    <div class="card shadow-sm border-success">
+                        <div class="card-body p-5">
+                            <h4 class="text-success mb-3" data-es="🌟 Presente y Futuro" data-en="🌟 Present and Future">🌟 Presente y Futuro</h4>
+                            <p class="lead" data-es="Hoy, la Junta sigue trabajando por el bienestar de sus habitantes, manteniendo viva la unión que permitió construir escuela, llevar energía y soñar con mejores vías." data-en="Today, the Board continues working for the well-being of its inhabitants, keeping alive the unity that allowed building the school, bringing electricity and dreaming of better roads.">
+                                Hoy, la Junta sigue trabajando por el bienestar de sus habitantes, manteniendo viva la unión que permitió construir escuela, llevar energía y soñar con mejores vías.
+                            </p>
+                            <p class="text-center text-primary fw-bold" data-es="El compromiso es seguir sembrando comunidad y cosechando progreso." data-en="The commitment is to continue sowing community and harvesting progress.">
+                                <em>"El compromiso es seguir sembrando comunidad y cosechando progreso."</em>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Productos Agrícolas -->
+    <section id="productos" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title" data-es="Nuestros Productos" data-en="Our Products">Nuestros Productos</h2>
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 mb-4">
+                    <div class="text-center">
+                        <img src="images/cafe.png" alt="Café de El Cardal" class="img-fluid rounded shadow" style="max-height: 300px;">
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <h3 class="text-primary mb-3" data-es="Café de Montaña" data-en="Mountain Coffee">Café de Montaña</h3>
+                    <p data-es="El café de la Vereda El Cardal se caracteriza por su excepcional calidad, cultivado en las montañas a una altitud ideal que le confiere un sabor único y aromático. Nuestros caficultores mantienen tradiciones ancestrales combinadas con técnicas modernas." data-en="The coffee from El Cardal Village is characterized by its exceptional quality, grown in the mountains at an ideal altitude that gives it a unique and aromatic flavor. Our coffee growers maintain ancestral traditions combined with modern techniques.">
+                        El café de la Vereda El Cardal se caracteriza por su excepcional calidad, cultivado en las montañas a una altitud ideal que le confiere un sabor único y aromático. Nuestros caficultores mantienen tradiciones ancestrales combinadas con técnicas modernas.
+                    </p>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-check text-success me-2"></i><span data-es="100% Orgánico" data-en="100% Organic">100% Orgánico</span></li>
+                        <li><i class="fas fa-check text-success me-2"></i><span data-es="Cultivo Sostenible" data-en="Sustainable Cultivation">Cultivo Sostenible</span></li>
+                        <li><i class="fas fa-check text-success me-2"></i><span data-es="Comercio Justo" data-en="Fair Trade">Comercio Justo</span></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 mb-4 order-lg-2">
+                    <div class="text-center">
+                        <img src="images/Cacaos.png" alt="Cacao de El Cardal" class="img-fluid rounded shadow" style="max-height: 300px;">
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4 order-lg-1">
+                    <h3 class="text-primary mb-3" data-es="Cacao Fino de Aroma" data-en="Fine Flavor Cacao">Cacao Fino de Aroma</h3>
+                    <p data-es="Nuestro cacao es reconocido por su calidad superior y sabor distintivo. Los agricultores de El Cardal han perfeccionado las técnicas de fermentación y secado para producir un cacao que es base de los mejores chocolates artesanales." data-en="Our cacao is recognized for its superior quality and distinctive flavor. El Cardal farmers have perfected fermentation and drying techniques to produce cacao that is the basis for the finest artisanal chocolates.">
+                        Nuestro cacao es reconocido por su calidad superior y sabor distintivo. Los agricultores de El Cardal han perfeccionado las técnicas de fermentación y secado para producir un cacao que es base de los mejores chocolates artesanales.
+                    </p>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-leaf text-success me-2"></i><span data-es="Variedades Nativas" data-en="Native Varieties">Variedades Nativas</span></li>
+                        <li><i class="fas fa-leaf text-success me-2"></i><span data-es="Proceso Artesanal" data-en="Artisanal Process">Proceso Artesanal</span></li>
+                        <li><i class="fas fa-leaf text-success me-2"></i><span data-es="Alta Calidad" data-en="High Quality">Alta Calidad</span></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4">
+                    <div class="text-center">
+                        <img src="images/Panela.png" alt="Panela de El Cardal" class="img-fluid rounded shadow" style="max-height: 300px;">
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <h3 class="text-primary mb-3" data-es="Panela Artesanal" data-en="Artisanal Panela">Panela Artesanal</h3>
+                    <p data-es="La panela de nuestra vereda conserva el sabor tradicional de antaño. Elaborada en trapiches familiares con métodos ancestrales, nuestra panela es un endulzante natural rico en minerales y vitaminas." data-en="The panela from our village preserves the traditional flavor of yesteryear. Made in family mills with ancestral methods, our panela is a natural sweetener rich in minerals and vitamins.">
+                        La panela de nuestra vereda conserva el sabor tradicional de antaño. Elaborada en trapiches familiares con métodos ancestrales, nuestra panela es un endulzante natural rico en minerales y vitaminas.
+                    </p>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-heart text-success me-2"></i><span data-es="100% Natural" data-en="100% Natural">100% Natural</span></li>
+                        <li><i class="fas fa-heart text-success me-2"></i><span data-es="Rico en Nutrientes" data-en="Rich in Nutrients">Rico en Nutrientes</span></li>
+                        <li><i class="fas fa-heart text-success me-2"></i><span data-es="Tradición Familiar" data-en="Family Tradition">Tradición Familiar</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Misión y Visión -->
+    <section id="mision-vision" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title" data-es="Misión y Visión" data-en="Mission & Vision">Misión y Visión</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="card h-100 shadow-sm mission-card">
+                        <div class="card-body text-center p-5">
+                            <div class="icon-container mb-4">
+                                <i class="fas fa-bullseye text-primary fa-3x"></i>
+                            </div>
+                            <h3 class="card-title mb-4" data-es="Misión" data-en="Mission">Misión</h3>
+                            <p class="card-text" data-es="Fomentar el desarrollo social, cultural, económico y ambiental de la vereda El Cardal, promoviendo la participación activa de sus habitantes y fortaleciendo los lazos comunitarios a través de proyectos y actividades que beneficien a todos." data-en="Promote the social, cultural, economic and environmental development of El Cardal village, promoting the active participation of its inhabitants and strengthening community ties through projects and activities that benefit everyone.">
+                                Fomentar el desarrollo social, cultural, económico y ambiental de la vereda El Cardal, promoviendo la participación activa de sus habitantes y fortaleciendo los lazos comunitarios a través de proyectos y actividades que beneficien a todos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="card h-100 shadow-sm vision-card">
+                        <div class="card-body text-center p-5">
+                            <div class="icon-container mb-4">
+                                <i class="fas fa-eye text-success fa-3x"></i>
+                            </div>
+                            <h3 class="card-title mb-4" data-es="Visión" data-en="Vision">Visión</h3>
+                            <p class="card-text" data-es="Ser una comunidad unida, próspera y reconocida por su compromiso con el bienestar colectivo, el cuidado del medio ambiente y la preservación de la identidad cultural, logrando un crecimiento sostenible y armonioso para las futuras generaciones." data-en="To be a united, prosperous community recognized for its commitment to collective well-being, environmental care and preservation of cultural identity, achieving sustainable and harmonious growth for future generations.">
+                                Ser una comunidad unida, próspera y reconocida por su compromiso con el bienestar colectivo, el cuidado del medio ambiente y la preservación de la identidad cultural, logrando un crecimiento sostenible y armonioso para las futuras generaciones.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Proyectos -->
+    <section id="proyectos" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title" data-es="Nuestros Proyectos" data-en="Our Projects">Nuestros Proyectos</h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card project-card h-100 shadow-sm">
+                        <img src="images/cafe.png" class="card-img-top" alt="Cultivo de Café">
+                        <div class="card-body">
+                            <h5 class="card-title" data-es="Proyecto Cafetero" data-en="Coffee Project">Proyecto Cafetero</h5>
+                            <p class="card-text" data-es="Fortalecimiento de la producción cafetera local, mejorando técnicas de cultivo y procesamiento para obtener café de alta calidad." data-en="Strengthening local coffee production, improving cultivation and processing techniques to obtain high-quality coffee.">
+                                Fortalecimiento de la producción cafetera local, mejorando técnicas de cultivo y procesamiento para obtener café de alta calidad.
+                            </p>
+                            <span class="badge bg-success project-status" data-es="En Progreso" data-en="In Progress">En Progreso</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card project-card h-100 shadow-sm">
+                        <img src="images/Cacaos.png" class="card-img-top" alt="Cultivo de Cacao">
+                        <div class="card-body">
+                            <h5 class="card-title" data-es="Producción de Cacao" data-en="Cacao Production">Producción de Cacao</h5>
+                            <p class="card-text" data-es="Desarrollo del cultivo de cacao orgánico, promoviendo prácticas sostenibles y la comercialización directa del producto." data-en="Development of organic cacao cultivation, promoting sustainable practices and direct product marketing.">
+                                Desarrollo del cultivo de cacao orgánico, promoviendo prácticas sostenibles y la comercialización directa del producto.
+                            </p>
+                            <span class="badge bg-warning project-status" data-es="Planificado" data-en="Planned">Planificado</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card project-card h-100 shadow-sm">
+                        <img src="images/Panela.png" class="card-img-top" alt="Producción de Panela">
+                        <div class="card-body">
+                            <h5 class="card-title" data-es="Trapiche Comunitario" data-en="Community Sugar Mill">Trapiche Comunitario</h5>
+                            <p class="card-text" data-es="Implementación de un trapiche comunitario para la producción de panela artesanal, generando ingresos para las familias." data-en="Implementation of a community sugar mill for artisanal panela production, generating income for families.">
+                                Implementación de un trapiche comunitario para la producción de panela artesanal, generando ingresos para las familias.
+                            </p>
+                            <span class="badge bg-primary project-status" data-es="Completado" data-en="Completed">Completado</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Avisos Parroquiales -->
+    <section id="avisos" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title" data-es="Avisos Parroquiales" data-en="Parish Notices">Avisos Parroquiales</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card shadow-sm">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0" data-es="Información Relevante" data-en="Relevant Information">Información Relevante</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="notice-item mb-3">
+                                <h6 class="text-primary" data-es="Misa Dominical" data-en="Sunday Mass">Misa Dominical</h6>
+                                <p class="mb-1" data-es="Todos los domingos a las 10:00 AM en la capilla de la vereda." data-en="Every Sunday at 10:00 AM in the village chapel.">Todos los domingos a las 10:00 AM en la capilla de la vereda.</p>
+                            </div>
+                            <div class="notice-item mb-3">
+                                <h6 class="text-primary" data-es="Horario de Atención JAC" data-en="JAC Office Hours">Horario de Atención JAC</h6>
+                                <p class="mb-1" data-es="Lunes a Viernes: 8:00 AM - 4:00 PM" data-en="Monday to Friday: 8:00 AM - 4:00 PM">Lunes a Viernes: 8:00 AM - 4:00 PM</p>
+                            </div>
+                            <div class="notice-item">
+                                <h6 class="text-primary" data-es="Actividades Comunitarias" data-en="Community Activities">Actividades Comunitarias</h6>
+                                <p class="mb-1" data-es="Reuniones comunitarias cada primer sábado del mes a las 3:00 PM." data-en="Community meetings every first Saturday of the month at 3:00 PM.">Reuniones comunitarias cada primer sábado del mes a las 3:00 PM.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Convocatorias -->
+    <section id="convocatorias" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title" data-es="Convocatorias" data-en="Calls for Participation">Convocatorias</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card shadow-sm convocatoria-card">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-bullhorn text-warning fa-2x me-3"></i>
+                                <h5 class="mb-0" data-es="Próxima Reunión Comunitaria" data-en="Next Community Meeting">Próxima Reunión Comunitaria</h5>
+                            </div>
+                            <p data-es="Se convoca a todos los habitantes de la vereda a participar en la reunión comunitaria del próximo sábado 15 de agosto a las 3:00 PM en el salón comunal." data-en="All village residents are called to participate in the community meeting next Saturday, August 15 at 3:00 PM in the community hall.">
+                                Se convoca a todos los habitantes de la vereda a participar en la reunión comunitaria del próximo sábado 15 de agosto a las 3:00 PM en el salón comunal.
+                            </p>
+                            <div class="mt-3">
+                                <span class="badge bg-info" data-es="Fecha: 15 de Agosto" data-en="Date: August 15">Fecha: 15 de Agosto</span>
+                                <span class="badge bg-info ms-2" data-es="Hora: 3:00 PM" data-en="Time: 3:00 PM">Hora: 3:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Eventos -->
+    <section id="eventos" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title" data-es="Eventos" data-en="Events">Eventos</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <h4 data-es="Próximos Eventos" data-en="Upcoming Events">Próximos Eventos</h4>
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <div class="event-item border-bottom pb-3 mb-3">
+                                <h6 class="text-primary" data-es="Festival Cultural de la Vereda" data-en="Village Cultural Festival">Festival Cultural de la Vereda</h6>
+                                <p class="mb-1 text-muted" data-es="20 de Agosto, 2025" data-en="August 20, 2025">20 de Agosto, 2025</p>
+                                <p class="small" data-es="Celebración anual con música, danza y gastronomía local." data-en="Annual celebration with music, dance and local gastronomy.">Celebración anual con música, danza y gastronomía local.</p>
+                            </div>
+                            <div class="event-item">
+                                <h6 class="text-primary" data-es="Jornada de Limpieza Ambiental" data-en="Environmental Cleanup Day">Jornada de Limpieza Ambiental</h6>
+                                <p class="mb-1 text-muted" data-es="25 de Agosto, 2025" data-en="August 25, 2025">25 de Agosto, 2025</p>
+                                <p class="small" data-es="Actividad comunitaria para el cuidado del medio ambiente." data-en="Community activity for environmental care.">Actividad comunitaria para el cuidado del medio ambiente.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <h4 data-es="Eventos Pasados" data-en="Past Events">Eventos Pasados</h4>
+                    <div class="row">
+                        <div class="col-6 mb-3">
+                            <img src="images/evento-1.jpg" alt="Evento pasado" class="img-fluid rounded shadow-sm">
+                        </div>
+                        <div class="col-6 mb-3">
+                            <img src="images/evento-2.jpg" alt="Evento pasado" class="img-fluid rounded shadow-sm">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Galería -->
+    <section id="galeria" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title" data-es="Galería" data-en="Gallery">Galería</h2>
+            <div class="row g-3">
+                <div class="col-lg-4 col-md-6">
+                    <img src="images/cafe.png" alt="Cultivo de Café en El Cardal" class="img-fluid rounded shadow gallery-img">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="images/Cacaos.png" alt="Cultivo de Cacao" class="img-fluid rounded shadow gallery-img">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="images/Panela.png" alt="Producción de Panela" class="img-fluid rounded shadow gallery-img">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="images/Logo de la Junta de Acción Comunal.png" alt="Logo JAC El Cardal" class="img-fluid rounded shadow gallery-img">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="images/cafe.png" alt="Granos de Café" class="img-fluid rounded shadow gallery-img">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="images/Cacaos.png" alt="Frutos de Cacao" class="img-fluid rounded shadow gallery-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title" data-es="Contacto" data-en="Contact">Contacto</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h5 class="card-title mb-4" data-es="Envíanos un Mensaje" data-en="Send us a Message">Envíanos un Mensaje</h5>
+                            <form>
+                                <div class="mb-3">
+                                    <label for="nombre" class="form-label" data-es="Nombre" data-en="Name">Nombre</label>
+                                    <input type="text" class="form-control" id="nombre" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label" data-es="Correo Electrónico" data-en="Email">Correo Electrónico</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="mensaje" class="form-label" data-es="Mensaje" data-en="Message">Mensaje</label>
+                                    <textarea class="form-control" id="mensaje" rows="4" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary" data-es="Enviar Mensaje" data-en="Send Message">Enviar Mensaje</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h5 class="card-title mb-4" data-es="Información de Contacto" data-en="Contact Information">Información de Contacto</h5>
+                            <div class="contact-info">
+                                <div class="contact-item mb-3">
+                                    <i class="fas fa-envelope text-primary me-3"></i>
+                                    <span>jacelverdaelcardal@gmail.com</span>
+                                </div>
+                                <div class="contact-item mb-3">
+                                    <i class="fas fa-phone text-primary me-3"></i>
+                                    <span>+57 300 123 4567</span>
+                                </div>
+                                <div class="contact-item mb-4">
+                                    <i class="fas fa-map-marker-alt text-primary me-3"></i>
+                                    <span data-es="Vereda El Cardal, San Carlos Antioquia - Colombia" data-en="El Cardal Village, Colombia">Vereda El Cardal, San Carlos Antioquia - Colombia</span>
+                                </div>
+                                <div class="map-container">
+                                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19706.006768121966!2d-74.94401554682977!3d6.2652046681272235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e43f94bb298e797%3A0x263dc74c83b06e84!2sescuela%20vereda%20el%20cardal!5e1!3m2!1ses-419!2sco!4v1754936650125!5m2!1ses-419!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                            width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
+                    <img src="images/Logo de la Junta de Acción Comunal.png" alt="Logo JAC El Cardal" class="footer-logo me-2">
+                    <span class="fw-bold">JAC El Cardal</span>
+                </div>
+                <div class="col-md-4 text-center mb-3 mb-md-0">
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center text-md-end">
+                    <small data-es="© 2025 JAC Vereda El Cardal. Todos los derechos reservados." data-en="© 2025 JAC El Cardal Village. All rights reserved.">
+                        © 2025 JAC Vereda El Cardal. Todos los derechos reservados.
+                    </small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Archivo JS personalizado -->
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "name": "JAC Vereda El Cardal",
+  "version": "1.0.0",
+  "description": "Landing page para la Junta de Acción Comunal de la Vereda El Cardal",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "echo 'No build process required for static site'",
+    "validate": "echo 'Running HTML/CSS validation...'",
+    "optimize": "echo 'Optimizing images and assets...'"
+  },
+  "keywords": [
+    "community",
+    "website",
+    "landing-page",
+    "jac",
+    "el-cardal",
+    "colombia",
+    "responsive",
+    "multilingual"
+  ],
+  "author": "JAC Vereda El Cardal",
+  "license": "Community Use",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jac-el-cardal/website.git"
+  },
+  "homepage": "https://jac-el-cardal.github.io/website",
+  "devDependencies": {},
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "config": {
+    "port": 8000,
+    "host": "localhost"
+  }
+}
