@@ -4,9 +4,9 @@
   "description": "Landing page para la Junta de Acción Comunal de la Vereda El Cardal",
   "main": "index.html",
   "scripts": {
-    "start": "python -m http.server 8000",
-    "dev": "python -m http.server 8000",
-    "build": "echo 'No build process required for static site'",
+    "start": "echo 'Static site - no start script needed'",
+    "dev": "echo 'Static site - open index.html in browser'",
+    "build": "echo 'Static site - no build required'",
     "validate": "echo 'Running HTML/CSS validation...'",
     "optimize": "echo 'Optimizing images and assets...'"
   },
